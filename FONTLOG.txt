@@ -1,0 +1,54 @@
+Zayn Sindhi Pro Bold 0.103 | 2026-12-19
+Renamed from Zayn Sindhi Display Pro Bold 0.102. Family, version and identifiers updated. Original credits follow.
+
+FONTLOG for Zayn Sindhi Display Pro
+===================================
+
+This file gives the history and the credits of the Zayn Sindhi Display Pro font software,
+as the SIL Open Font License recommends.
+
+Basic font information
+----------------------
+Zayn Sindhi Display Pro is a bold display typeface for Sindhi in the Arabic script: heavy,
+low-contrast letters on a Naskh skeleton with diamond dots. It covers the 52 units of the
+Sindhi alphabet, the Sindhi digits, the signs U+06FD and U+06FE and the Sindhi comma and
+semicolon, and keeps the Arabic, Persian and Urdu coverage of its foundation.
+
+It is built by a script from the Vazirmatn variable font (weight 770 on its weight axis).
+The script adds the Sindhi letters the foundation lacks, a short-tailed Sindhi meem, Sindhi
+digit forms and Sindhi mark behaviour, makes the letters taller and narrower, enlarges the
+dots, and then tests every pair of letters and adds spacing where dots would touch.
+
+Only one style exists: Bold.
+
+ChangeLog
+---------
+See VERSION_HISTORY.md for details.
+
+2026-12-18  0.102  Release candidate. Western figures redrawn (proportional, tabular via tnum),
+                   lengthened joins as long letter forms, Windows clipping box from shaped
+                   extents, review fixes. Awaiting native review.
+2026-12-18  0.101  Stylistic sets named. First version given to the owner for native review.
+2026-12-18  0.100  First complete build (internal checkpoint).
+
+Acknowledgements
+----------------
+N: Saber Rastikerdar and the Vazirmatn Project Authors
+W: https://github.com/rastikerdar/vazirmatn
+D: Designer and developer of Vazirmatn, the foundation of this font (SIL OFL 1.1).
+
+N: The Roboto authors (Google)
+D: Latin, Greek and Cyrillic glyphs, imported into Vazirmatn from the Roboto variable font
+   under the Apache License 2.0.
+
+N: SIL Global
+W: https://software.sil.org/lateef/
+D: Lateef, Scheherazade New and Harmattan and their documentation were the reference for
+   Sindhi letter structure and behaviour. No outline of theirs is in this font.
+
+N: The Unicode Consortium
+D: The Unicode Standard and the Unicode Character Database define the letters built here.
+
+N: The Zayn Sindhi Display Pro project
+D: Sindhi extension, display proportions, build and test software. Native review of the
+   Sindhi letterforms is by the project owner, a native Sindhi speaker, and is still open.
